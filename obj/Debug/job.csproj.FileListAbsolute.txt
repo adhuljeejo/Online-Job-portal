@@ -1,0 +1,302 @@
+D:\adhul imca22\job\job\obj\Debug\job.csprojResolveAssemblyReference.cache
+D:\adhul imca22\job\job\bin\roslyn\csc.exe
+D:\adhul imca22\job\job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\adhul imca22\job\job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\adhul imca22\job\job\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\adhul imca22\job\job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\adhul imca22\job\job\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\adhul imca22\job\job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\adhul imca22\job\job\bin\roslyn\System.Collections.Immutable.dll
+D:\adhul imca22\job\job\bin\roslyn\System.Reflection.Metadata.dll
+D:\adhul imca22\job\job\bin\roslyn\vbc.exe
+D:\adhul imca22\job\job\bin\roslyn\VBCSCompiler.exe
+D:\adhul imca22\job\job\bin\roslyn\VBCSCompiler.exe.config
+D:\adhul imca22\job\job\bin\job.dll.config
+D:\adhul imca22\job\job\bin\job.dll
+D:\adhul imca22\job\job\bin\job.pdb
+D:\adhul imca22\job\job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\adhul imca22\job\job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\adhul imca22\job\job\obj\Debug\job.dll
+D:\adhul imca22\job\job\obj\Debug\job.pdb
+D:\adhul imca22 1\job\job\obj\Debug\job.csprojResolveAssemblyReference.cache
+D:\adhul imca22 1\job\job\obj\Debug\job.dll
+D:\adhul imca22 1\job\job\obj\Debug\job.pdb
+D:\adhul imca22 1\job\job\bin\roslyn\csc.exe
+D:\adhul imca22 1\job\job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\adhul imca22 1\job\job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\adhul imca22 1\job\job\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\adhul imca22 1\job\job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\adhul imca22 1\job\job\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\adhul imca22 1\job\job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\adhul imca22 1\job\job\bin\roslyn\System.Collections.Immutable.dll
+D:\adhul imca22 1\job\job\bin\roslyn\System.Reflection.Metadata.dll
+D:\adhul imca22 1\job\job\bin\roslyn\vbc.exe
+D:\adhul imca22 1\job\job\bin\roslyn\VBCSCompiler.exe
+D:\adhul imca22 1\job\job\bin\roslyn\VBCSCompiler.exe.config
+D:\adhul imca22 1\job\job\bin\job.dll.config
+D:\adhul imca22 1\job\job\bin\job.dll
+D:\adhul imca22 1\job\job\bin\job.pdb
+D:\adhul imca22 1\job\job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\adhul imca22 1\job\job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\adhul imca22 2\job\job\obj\Debug\job.csprojResolveAssemblyReference.cache
+D:\adhul imca22 2\job\job\obj\Debug\job.dll
+D:\adhul imca22 2\job\job\obj\Debug\job.pdb
+D:\adhul imca22 2\job\job\bin\roslyn\csc.exe
+D:\adhul imca22 2\job\job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\adhul imca22 2\job\job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\adhul imca22 2\job\job\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\adhul imca22 2\job\job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\adhul imca22 2\job\job\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\adhul imca22 2\job\job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\adhul imca22 2\job\job\bin\roslyn\System.Collections.Immutable.dll
+D:\adhul imca22 2\job\job\bin\roslyn\System.Reflection.Metadata.dll
+D:\adhul imca22 2\job\job\bin\roslyn\vbc.exe
+D:\adhul imca22 2\job\job\bin\roslyn\VBCSCompiler.exe
+D:\adhul imca22 2\job\job\bin\roslyn\VBCSCompiler.exe.config
+D:\adhul imca22 2\job\job\bin\job.dll.config
+D:\adhul imca22 2\job\job\bin\job.dll
+D:\adhul imca22 2\job\job\bin\job.pdb
+D:\adhul imca22 2\job\job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\adhul imca22 2\job\job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\adhul imca22 proj\job\job\bin\roslyn\csc.exe
+D:\adhul imca22 proj\job\job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\adhul imca22 proj\job\job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\adhul imca22 proj\job\job\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\adhul imca22 proj\job\job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\adhul imca22 proj\job\job\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\adhul imca22 proj\job\job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\adhul imca22 proj\job\job\bin\roslyn\System.Collections.Immutable.dll
+D:\adhul imca22 proj\job\job\bin\roslyn\System.Reflection.Metadata.dll
+D:\adhul imca22 proj\job\job\bin\roslyn\vbc.exe
+D:\adhul imca22 proj\job\job\bin\roslyn\VBCSCompiler.exe
+D:\adhul imca22 proj\job\job\bin\roslyn\VBCSCompiler.exe.config
+D:\adhul imca22 proj\job\job\bin\job.dll.config
+D:\adhul imca22 proj\job\job\bin\job.dll
+D:\adhul imca22 proj\job\job\bin\job.pdb
+D:\adhul imca22 proj\job\job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\adhul imca22 proj\job\job\obj\Debug\job.csprojResolveAssemblyReference.cache
+D:\adhul imca22 proj\job\job\obj\Debug\job.dll
+D:\adhul imca22 proj\job\job\obj\Debug\job.pdb
+\\coral\imca22049\adhul imca22 proj\job\job\bin\roslyn\csc.exe
+\\coral\imca22049\adhul imca22 proj\job\job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+\\coral\imca22049\adhul imca22 proj\job\job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+\\coral\imca22049\adhul imca22 proj\job\job\bin\roslyn\Microsoft.CodeAnalysis.dll
+\\coral\imca22049\adhul imca22 proj\job\job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+\\coral\imca22049\adhul imca22 proj\job\job\bin\roslyn\Microsoft.CSharp.Core.targets
+\\coral\imca22049\adhul imca22 proj\job\job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+\\coral\imca22049\adhul imca22 proj\job\job\bin\roslyn\System.Collections.Immutable.dll
+\\coral\imca22049\adhul imca22 proj\job\job\bin\roslyn\System.Reflection.Metadata.dll
+\\coral\imca22049\adhul imca22 proj\job\job\bin\roslyn\vbc.exe
+\\coral\imca22049\adhul imca22 proj\job\job\bin\roslyn\VBCSCompiler.exe
+\\coral\imca22049\adhul imca22 proj\job\job\bin\roslyn\VBCSCompiler.exe.config
+\\coral\imca22049\adhul imca22 proj\job\job\bin\job.dll.config
+\\coral\imca22049\adhul imca22 proj\job\job\bin\job.dll
+\\coral\imca22049\adhul imca22 proj\job\job\bin\job.pdb
+\\coral\imca22049\adhul imca22 proj\job\job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+\\coral\imca22049\adhul imca22 proj\job\job\obj\Debug\job.csprojResolveAssemblyReference.cache
+\\coral\imca22049\adhul imca22 proj\job\job\obj\Debug\job.dll
+\\coral\imca22049\adhul imca22 proj\job\job\obj\Debug\job.pdb
+C:\Users\ashik\OneDrive\Desktop\job\job\bin\roslyn\csc.exe
+C:\Users\ashik\OneDrive\Desktop\job\job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\ashik\OneDrive\Desktop\job\job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ashik\OneDrive\Desktop\job\job\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\ashik\OneDrive\Desktop\job\job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\ashik\OneDrive\Desktop\job\job\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\ashik\OneDrive\Desktop\job\job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\ashik\OneDrive\Desktop\job\job\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\ashik\OneDrive\Desktop\job\job\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\ashik\OneDrive\Desktop\job\job\bin\roslyn\vbc.exe
+C:\Users\ashik\OneDrive\Desktop\job\job\bin\roslyn\VBCSCompiler.exe
+C:\Users\ashik\OneDrive\Desktop\job\job\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\ashik\OneDrive\Desktop\job\job\bin\job.dll.config
+C:\Users\ashik\OneDrive\Desktop\job\job\bin\job.dll
+C:\Users\ashik\OneDrive\Desktop\job\job\bin\job.pdb
+C:\Users\ashik\OneDrive\Desktop\job\job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\ashik\OneDrive\Desktop\job\job\obj\Debug\job.csprojResolveAssemblyReference.cache
+C:\Users\ashik\OneDrive\Desktop\job\job\obj\Debug\job.dll
+C:\Users\ashik\OneDrive\Desktop\job\job\obj\Debug\job.pdb
+D:\adhul imca22 proj 2\job\job\bin\roslyn\csc.exe
+D:\adhul imca22 proj 2\job\job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\adhul imca22 proj 2\job\job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\adhul imca22 proj 2\job\job\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\adhul imca22 proj 2\job\job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\adhul imca22 proj 2\job\job\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\adhul imca22 proj 2\job\job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\adhul imca22 proj 2\job\job\bin\roslyn\System.Collections.Immutable.dll
+D:\adhul imca22 proj 2\job\job\bin\roslyn\System.Reflection.Metadata.dll
+D:\adhul imca22 proj 2\job\job\bin\roslyn\vbc.exe
+D:\adhul imca22 proj 2\job\job\bin\roslyn\VBCSCompiler.exe
+D:\adhul imca22 proj 2\job\job\bin\roslyn\VBCSCompiler.exe.config
+D:\adhul imca22 proj 2\job\job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\adhul imca22 proj 2\job\job\obj\Debug\job.csprojResolveAssemblyReference.cache
+D:\adhul imca22 proj 2\job\job\obj\Debug\job.dll
+D:\adhul imca22 proj 2\job\job\obj\Debug\job.pdb
+D:\adhul imca22 proj 2\job\job\bin\job.dll.config
+D:\adhul imca22 proj 2\job\job\bin\job.dll
+D:\adhul imca22 proj 2\job\job\bin\job.pdb
+D:\adhul imca22 proj 2.1\job\job\bin\roslyn\csc.exe
+D:\adhul imca22 proj 2.1\job\job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\adhul imca22 proj 2.1\job\job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\adhul imca22 proj 2.1\job\job\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\adhul imca22 proj 2.1\job\job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\adhul imca22 proj 2.1\job\job\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\adhul imca22 proj 2.1\job\job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\adhul imca22 proj 2.1\job\job\bin\roslyn\System.Collections.Immutable.dll
+D:\adhul imca22 proj 2.1\job\job\bin\roslyn\System.Reflection.Metadata.dll
+D:\adhul imca22 proj 2.1\job\job\bin\roslyn\vbc.exe
+D:\adhul imca22 proj 2.1\job\job\bin\roslyn\VBCSCompiler.exe
+D:\adhul imca22 proj 2.1\job\job\bin\roslyn\VBCSCompiler.exe.config
+D:\adhul imca22 proj 2.1\job\job\bin\job.dll.config
+D:\adhul imca22 proj 2.1\job\job\bin\job.dll
+D:\adhul imca22 proj 2.1\job\job\bin\job.pdb
+D:\adhul imca22 proj 2.1\job\job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\adhul imca22 proj 2.1\job\job\obj\Debug\job.csprojResolveAssemblyReference.cache
+D:\adhul imca22 proj 2.1\job\job\obj\Debug\job.dll
+D:\adhul imca22 proj 2.1\job\job\obj\Debug\job.pdb
+D:\adhul imca22 proj 2.2\job\job\bin\roslyn\csc.exe
+D:\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\adhul imca22 proj 2.2\job\job\bin\roslyn\System.Collections.Immutable.dll
+D:\adhul imca22 proj 2.2\job\job\bin\roslyn\System.Reflection.Metadata.dll
+D:\adhul imca22 proj 2.2\job\job\bin\roslyn\vbc.exe
+D:\adhul imca22 proj 2.2\job\job\bin\roslyn\VBCSCompiler.exe
+D:\adhul imca22 proj 2.2\job\job\bin\roslyn\VBCSCompiler.exe.config
+D:\adhul imca22 proj 2.2\job\job\bin\job.dll.config
+D:\adhul imca22 proj 2.2\job\job\bin\job.dll
+D:\adhul imca22 proj 2.2\job\job\bin\job.pdb
+D:\adhul imca22 proj 2.2\job\job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\adhul imca22 proj 2.2\job\job\obj\Debug\job.csprojResolveAssemblyReference.cache
+D:\adhul imca22 proj 2.2\job\job\obj\Debug\job.dll
+D:\adhul imca22 proj 2.2\job\job\obj\Debug\job.pdb
+E:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\csc.exe
+E:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\System.Collections.Immutable.dll
+E:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\System.Reflection.Metadata.dll
+E:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\vbc.exe
+E:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\VBCSCompiler.exe
+E:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\VBCSCompiler.exe.config
+E:\new proj\adhul imca22 proj 2.2\job\job\bin\job.dll.config
+E:\new proj\adhul imca22 proj 2.2\job\job\bin\job.dll
+E:\new proj\adhul imca22 proj 2.2\job\job\bin\job.pdb
+E:\new proj\adhul imca22 proj 2.2\job\job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\new proj\adhul imca22 proj 2.2\job\job\obj\Debug\job.csprojResolveAssemblyReference.cache
+E:\new proj\adhul imca22 proj 2.2\job\job\obj\Debug\job.dll
+E:\new proj\adhul imca22 proj 2.2\job\job\obj\Debug\job.pdb
+F:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\csc.exe
+F:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.dll
+F:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CSharp.Core.targets
+F:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+F:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\System.Collections.Immutable.dll
+F:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\System.Reflection.Metadata.dll
+F:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\vbc.exe
+F:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\VBCSCompiler.exe
+F:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\VBCSCompiler.exe.config
+F:\new proj\adhul imca22 proj 2.2\job\job\bin\job.dll.config
+F:\new proj\adhul imca22 proj 2.2\job\job\bin\job.dll
+F:\new proj\adhul imca22 proj 2.2\job\job\bin\job.pdb
+F:\new proj\adhul imca22 proj 2.2\job\job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+F:\new proj\adhul imca22 proj 2.2\job\job\obj\Debug\job.csprojResolveAssemblyReference.cache
+F:\new proj\adhul imca22 proj 2.2\job\job\obj\Debug\job.dll
+F:\new proj\adhul imca22 proj 2.2\job\job\obj\Debug\job.pdb
+D:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\csc.exe
+D:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\System.Collections.Immutable.dll
+D:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\System.Reflection.Metadata.dll
+D:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\vbc.exe
+D:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\VBCSCompiler.exe
+D:\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\VBCSCompiler.exe.config
+D:\new proj\adhul imca22 proj 2.2\job\job\bin\job.dll.config
+D:\new proj\adhul imca22 proj 2.2\job\job\bin\job.dll
+D:\new proj\adhul imca22 proj 2.2\job\job\bin\job.pdb
+D:\new proj\adhul imca22 proj 2.2\job\job\obj\Debug\job.dll
+D:\new proj\adhul imca22 proj 2.2\job\job\obj\Debug\job.pdb
+D:\new proj\adhul imca22 proj 2.2\job\job\obj\Debug\job.csprojResolveAssemblyReference.cache
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\csc.exe
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\System.Collections.Immutable.dll
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\System.Reflection.Metadata.dll
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\vbc.exe
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\VBCSCompiler.exe
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\VBCSCompiler.exe.config
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\job.dll.config
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\job.dll
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\job.pdb
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\obj\Debug\job.csprojResolveAssemblyReference.cache
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\obj\Debug\job.dll
+C:\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\obj\Debug\job.pdb
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\csc.exe
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\System.Collections.Immutable.dll
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\System.Reflection.Metadata.dll
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\vbc.exe
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\VBCSCompiler.exe
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\roslyn\VBCSCompiler.exe.config
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\job.dll.config
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\job.dll
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\bin\job.pdb
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\obj\Debug\job.csprojResolveAssemblyReference.cache
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\obj\Debug\job.dll
+C:\adhul 2\sem 6 final\new proj\adhul imca22 proj 2.2\job\job\obj\Debug\job.pdb
+C:\adhul imca22 proj 2.2\job\job\bin\roslyn\csc.exe
+C:\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\adhul imca22 proj 2.2\job\job\bin\roslyn\System.Collections.Immutable.dll
+C:\adhul imca22 proj 2.2\job\job\bin\roslyn\System.Reflection.Metadata.dll
+C:\adhul imca22 proj 2.2\job\job\bin\roslyn\vbc.exe
+C:\adhul imca22 proj 2.2\job\job\bin\roslyn\VBCSCompiler.exe
+C:\adhul imca22 proj 2.2\job\job\bin\roslyn\VBCSCompiler.exe.config
+C:\adhul imca22 proj 2.2\job\job\bin\job.dll.config
+C:\adhul imca22 proj 2.2\job\job\bin\job.dll
+C:\adhul imca22 proj 2.2\job\job\bin\job.pdb
+C:\adhul imca22 proj 2.2\job\job\obj\Debug\job.csprojResolveAssemblyReference.cache
+C:\adhul imca22 proj 2.2\job\job\obj\Debug\job.dll
+C:\adhul imca22 proj 2.2\job\job\obj\Debug\job.pdb
+C:\adhul 5\adhul imca22 proj 2.2\job\job\bin\roslyn\csc.exe
+C:\adhul 5\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\adhul 5\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\adhul 5\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\adhul 5\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\adhul 5\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\adhul 5\adhul imca22 proj 2.2\job\job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\adhul 5\adhul imca22 proj 2.2\job\job\bin\roslyn\System.Collections.Immutable.dll
+C:\adhul 5\adhul imca22 proj 2.2\job\job\bin\roslyn\System.Reflection.Metadata.dll
+C:\adhul 5\adhul imca22 proj 2.2\job\job\bin\roslyn\vbc.exe
+C:\adhul 5\adhul imca22 proj 2.2\job\job\bin\roslyn\VBCSCompiler.exe
+C:\adhul 5\adhul imca22 proj 2.2\job\job\bin\roslyn\VBCSCompiler.exe.config
+C:\adhul 5\adhul imca22 proj 2.2\job\job\bin\job.dll.config
+C:\adhul 5\adhul imca22 proj 2.2\job\job\bin\job.dll
+C:\adhul 5\adhul imca22 proj 2.2\job\job\bin\job.pdb
+C:\adhul 5\adhul imca22 proj 2.2\job\job\obj\Debug\job.csprojResolveAssemblyReference.cache
+C:\adhul 5\adhul imca22 proj 2.2\job\job\obj\Debug\job.dll
+C:\adhul 5\adhul imca22 proj 2.2\job\job\obj\Debug\job.pdb

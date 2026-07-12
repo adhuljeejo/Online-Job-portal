@@ -1,0 +1,227 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="menu.master.cs" Inherits="job.menu" %>
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Job Portal - Mini Project</title>
+
+    <style>
+        /* Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html, body {
+            height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+        }
+
+        /* Background */
+        body {
+            background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+            position: relative;
+        }
+
+        h3 { color: black; }
+        p { color: black !important; }
+
+        /* Navbar */
+        nav {
+            position: relative;
+            z-index: 1;
+            background-color: rgba(0, 51, 102, 0.85);
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.7rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+        }
+
+        ul.menu {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        ul.menu li a {
+            color: white;
+            text-decoration: none; /* No underline */
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 4px;
+            transition: background-color 0.3s ease, border-bottom-color 0.3s ease;
+            border-bottom: 2px solid transparent; /* underline effect */
+            display: inline-block;
+        }
+
+        ul.menu li a:hover {
+            background-color: #0059b3;
+            border-bottom-color: #ff6600; /* colored underline on hover */
+        }
+
+        .auth-buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .auth-buttons a {
+            padding: 8px 18px;
+            border-radius: 4px;
+            font-weight: 600;
+            text-decoration: none; /* no underline */
+            border: 2px solid transparent;
+            display: inline-block;
+            transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, border-bottom-color 0.3s ease;
+            border-bottom: 2px solid transparent;
+        }
+
+        .auth-buttons a.login {
+            background: transparent;
+            border: 2px solid white;
+            color: white;
+        }
+
+        .auth-buttons a.login:hover {
+            background: white;
+            color: #003366;
+            border-bottom-color: #003366; /* colored underline on hover */
+        }
+
+        .auth-buttons a.register {
+            background: #ff6600;
+            color: white;
+            border-color: #ff6600;
+        }
+
+        .auth-buttons a.register:hover {
+            background: #cc5200;
+            border-bottom-color: #cc5200; /* colored underline on hover */
+        }
+
+        /* Logout Button Custom Style */
+        .logout-btn {
+            background-color: #e60000;
+            color: white;
+            padding: 8px 18px;
+            border: 2px solid #e60000;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .logout-btn:hover {
+            background-color: #cc0000;
+            border-color: #cc0000;
+            transform: scale(1.05);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            margin-top: 50px;
+            animation: fadeIn 2s ease-in;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Features Section */
+        .features {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 50px auto;
+            flex-wrap: wrap;
+            max-width: 1200px;
+        }
+
+        .feature-card img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 15px;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Responsive */
+        @media (max-width: 700px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            ul.menu {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .auth-buttons {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <!-- Navbar -->
+        <nav>
+            <div class="logo">JobPortal</div>
+            <ul class="menu">
+                <li><a href="home.aspx">Home</a></li>
+                <li><a href="view.aspx">Jobs</a></li>
+                <li><a href="viewcompany.aspx">Companies</a></li>
+                <li><a href="datereport.aspx">Report</a></li>
+                <li><a href="contact.aspx">Contact</a></li>
+                <li><a href="feedback.aspx">Feedback</a></li>
+                <li><a href="profilecu.aspx">Profile</a></li>
+            </ul>
+
+            <!-- Login/Register Buttons -->
+            <asp:PlaceHolder ID="login" runat="server" Visible="true">
+                <div class="auth-buttons">
+                    <a href="login.aspx" class="login">Login</a>
+                    <a href="register.aspx" class="register">Register</a>
+                </div>
+            </asp:PlaceHolder>
+
+            <!-- Stylish Logout Button -->
+            <asp:PlaceHolder ID="logout" runat="server" Visible="false">
+                <div class="auth-buttons">
+                    <asp:Button ID="btnLogout" runat="server" Text="Logout" CssClass="logout-btn" OnClick="btnLogout_Click"  />
+                    <a href ="home.aspx"></a>
+                </div>
+            </asp:PlaceHolder>
+        </nav>
+
+        <!-- Page Content -->
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server"></asp:ContentPlaceHolder>
+    </form>
+</body>
+</html>
